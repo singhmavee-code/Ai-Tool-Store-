@@ -1,0 +1,39 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# The Android Open Source Project build system
+/build
+
+# Compiled Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
