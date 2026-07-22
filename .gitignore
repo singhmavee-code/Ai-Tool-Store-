@@ -7,6 +7,11 @@ build/
 # Local configuration file (sdk path, etc)
 local.properties
 
+# Keystore files
+*.keystore
+*.jks
+keystore.properties
+
 # Android Studio files
 .idea/
 *.iml

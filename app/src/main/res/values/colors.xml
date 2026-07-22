@@ -8,4 +8,8 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="red_500">#FFE53935</color>
+    <color name="splash_bg">#FF6200EE</color>
+    <color name="progress_bg">#FFEAEAEA</color>
+    <color name="light_gray">#FFF5F5F5</color>
+    <color name="dark_gray">#FF666666</color>
 </resources>

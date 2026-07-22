@@ -2,4 +2,8 @@
 <resources>
     <string name="app_name">AI Tool Store</string>
     <string name="app_description">Your gateway to powerful AI tools and applications</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_share">Share</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="action_about">About</string>
 </resources>
